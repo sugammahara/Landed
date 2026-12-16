@@ -91,3 +91,4 @@ For multi-region checks, search the same product in locations such as Kathmandu 
 - `lib/scoring.ts`: currency conversion, landed cost, live-market median comparisons, and winner awards.
 - `lib/regions.ts`: location, currency, shipping, and tax assumptions.
 - `prisma/schema.prisma`: optional alert and price-observation storage schema.
+# Landed
