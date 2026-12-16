@@ -1,0 +1,10 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "crons": [
+    {
+      "path": "/api/cron/check-alerts",
+      "schedule": "0 5 * * *"
+    }
+  ]
+}
